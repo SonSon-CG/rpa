@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AutoClicker</string>
+    <string name="accessibility_service_label">Auto Clicker RPA Service</string>
+</resources>
